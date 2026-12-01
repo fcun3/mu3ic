@@ -1,0 +1,74 @@
+name: 问题反馈 / Bug report
+description: 哪里不对、出错、崩溃 / Something is wrong, broken, or crashes
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues 是公开的。**请不要贴服务器地址、账号、密码、激活码或别的个人信息**；截图前先遮住这些内容。
+        Issues are public. **Please don't paste server addresses, usernames, passwords, activation codes, or other personal information**; redact screenshots first.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 哪个端 / Platform
+      options:
+        - Android 手机 / Android phone
+        - Android 电视 / Android TV
+        - iOS
+        - macOS
+        - Windows
+        - Linux
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Mu3ic 版本 / Mu3ic version
+      description: App 里「设置 › 关于」 / Settings › About
+      placeholder: "1.8.3"
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: 设备与系统版本 / Device and OS version
+      placeholder: "Pixel 8, Android 16"
+  - type: dropdown
+    id: server
+    attributes:
+      label: 曲库类型 / Library type
+      multiple: true
+      options:
+        - Navidrome / Subsonic
+        - Jellyfin
+        - Emby
+        - 本机文件 / Local files
+        - 其他 / Other
+  - type: textarea
+    id: what
+    attributes:
+      label: 发生了什么 / What happened
+      description: 你看到了什么，你原本期望看到什么 / What you saw, and what you expected
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 怎么重现 / Steps to reproduce
+      placeholder: |
+        1.
+        2.
+        3.
+  - type: input
+    id: diag
+    attributes:
+      label: 诊断报告编号（可选） / Diagnostic report ID (optional)
+      description: 在 App 里点「发送诊断报告」，发送成功后会显示一个编号，贴在这里我们就能找到那份报告 / Tap "Send diagnostic report" in the app and paste the ID it shows
+      placeholder: "K7Q2-M9XA"
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 隐私 / Privacy
+      options:
+        - label: 我确认上面没有服务器地址、账号、密码、激活码或个人信息 / I confirm there is no server address, username, password, activation code, or personal information above
+          required: true

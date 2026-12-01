@@ -1,0 +1,31 @@
+name: 建议 / Feature request
+description: 想要的功能、可以做得更好的地方 / Something you'd like, or something that could be better
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues 是公开的，请不要贴个人信息。提之前可以先搜一下有没有人提过。
+        Issues are public; please don't include personal information. Please search existing issues first.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 哪个端 / Platform
+      multiple: true
+      options:
+        - Android 手机 / Android phone
+        - Android 电视 / Android TV
+        - iOS
+        - 桌面版 / Desktop
+        - 都要 / All
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你想解决什么问题 / What problem would this solve
+      description: 说说你在做什么、哪里不顺手 / What you were doing, and what got in the way
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: 你设想的做法 / What you have in mind
