@@ -1,10 +1,10 @@
 [![Mu3ic：你整理的曲库，值得一个好播放器](assets/banner.jpg)](https://mu3ic.xyz/)
 
-# Mu3ic 发布仓库
+# Mu3ic
 
-[Mu3ic](https://mu3ic.xyz/) 是一个连接自建音乐服务器（[Navidrome](https://www.navidrome.org/) / Subsonic、[Jellyfin](https://jellyfin.org/)、[Emby](https://emby.media/)）的音乐播放器。它是播放器软件，**不提供、不分发任何音乐**，只播放你自己服务器里的曲库。
+[Mu3ic](https://mu3ic.xyz/) 是一个连接自建音乐服务器（[Navidrome](https://www.navidrome.org/) / Subsonic、[Jellyfin](https://jellyfin.org/)、[Emby](https://emby.media/)）的播放器，音乐、电台、播客、听书都在一个 App 里。它是播放器软件，**不提供、不分发任何音乐**，音乐只来自你自己服务器里的曲库。
 
-**本仓库只放发布的安装包，不含任何源码**，也不接收 PR。问题和建议欢迎提在 [Issues](https://github.com/fcun3/mu3ic/issues) 里。
+这里是 Mu3ic 在 GitHub 上的仓库：安装包、反馈和相关资料都放在这里。Mu3ic 不是开源软件，**本仓库不含源代码**，也不接收 PR；问题和建议欢迎提在 [Issues](https://github.com/fcun3/mu3ic/issues) 里。
 
 ## 下载哪个
 
